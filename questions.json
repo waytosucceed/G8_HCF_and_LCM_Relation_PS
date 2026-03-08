@@ -1,0 +1,144 @@
+{
+  "heading": "G8_HCF & LCM Relation",
+  "topics": [
+    {
+      "heading": "HCF & LCM Relation",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "The HCF of two numbers is 9 and their LCM is 360.<br>If one number is 45, what is the other number?"
+    ],
+    "options": [
+      { "text": "54" },
+      { "text": "72" },
+      { "text": "80" },
+      { "text": "90" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The HCF of two numbers is 7, their LCM is 280, and one number is 56.<br>The other number is:"
+    ],
+    "options": [
+      { "text": "28" },
+      { "text": "30" },
+      { "text": "40" },
+      { "text": "35" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The product of two numbers is 1320 and their HCF is 12.<br>Find the LCM."
+    ],
+    "options": [
+      { "text": "100" },
+      { "text": "110" },
+      { "text": "120" },
+      { "text": "130" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The product of two numbers is 1680 and their HCF is 24.<br>What is their LCM?"
+    ],
+    "options": [
+      { "text": "70" },
+      { "text": "60" },
+      { "text": "80" },
+      { "text": "90" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The product of two numbers is 1800 and their LCM is 300.<br>What is their HCF?"
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "60" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "If the product of two numbers is 2520 and their LCM is 420,then their HCF is:"
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Two numbers are 36 and 54. Their HCF is 18.\nFind their LCM."
+    ],
+    "options": [
+      { "text": "96" },
+      { "text": "108" },
+      { "text": "144" },
+      { "text": "216" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Two numbers are 84 and 126. If their HCF is 42, what is their LCM?"
+    ],
+    "options": [
+      { "text": "252" },
+      { "text": "210" },
+      { "text": "282" },
+      { "text": "294" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The LCM of 50 and 51 is ______."
+    ],
+    "options": [
+      { "text": "2,551" },
+      { "text": "17, 223" },
+      { "text": "19, 221" },
+      { "text": "23, 217" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The LCM of two numbers is 625 and one of them is a prime number.<br>Find their GCD."
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "25" },
+      { "text": "1" },
+      { "text": "125" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+
+    }
+  ]
+}

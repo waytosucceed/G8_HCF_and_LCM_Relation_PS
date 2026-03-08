@@ -1,0 +1,245 @@
+{
+  "heading": "G6_Factors And Multiples, Prime Factorization",
+  "topics": [
+    {
+      "heading": "Factors And Multiples, Prime Factorization",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the factor pairs for the number 30:<br>30 = 1 × ______<br>30 = 2 × ______<br>30 = 3 × ______<br>30 = 5 × ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["30","15","10","6"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Work out the missing numbers<br>1 × ______ = 24<br>2 × ______ = 24<br>3 × ______ = 24<br>4 × ______ = 24<br>The factors of 24 are 1, ______ , ______ , ______ , ______, ______ , ______, 24"
+    ],
+    "input": ["","","","","","","","","",""],
+    "answer": ["24","12","8","6","2","3","4","6","8","12"],
+    "unorderedIndices": [4,5,6,7,8,9]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the factor pairs for the number 20:<br>20 = 1 × ______<br>20 = ______ × 10<br>20 = 4 × ______"
+    ],
+    "input": ["","",""],
+    "answer": ["20","2","5"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Fill the given blanks:<br>1 × ______ = 19<br>The factors of 19 are ______ , ______"
+    ],
+    "input": ["","",""],
+    "answer": ["19","1","19"],
+    "unorderedIndices": [1,2]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Write the first five multiples of 6.<br>6, ______, ______, ______, ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["12","18","24","30"],
+    "unorderedIndices": [0,1,2,3]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Fill in the blanks: Write the first four multiples of 9.<br>______, ______, ______, ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["9","18","27","36"],
+    "unorderedIndices": [0,1,2,3]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Aman doubts one number in the list below is not a multiple of 8. Which one is that number?<br>8, 16, 24, 32, 41"
+    ],
+    "options": [
+      { "text": "41" },
+      { "text": "16" },
+      { "text": "24" },
+      { "text": "32" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which number does not belong to the following list containing the multiples of 12?<br>12, 24, 36, 50"
+    ],
+    "options": [
+      { "text": "24" },
+      { "text": "36" },
+      { "text": "50" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following numbers is a common multiple of 6 and 9?"
+    ],
+    "options": [
+      { "text": "24" },
+      { "text": "27" },
+      { "text": "36" },
+      { "text": "45" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "(5, 7) is a pair of twin primes."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "All coprime numbers must be prime."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Which of the following pairs are coprime?"
+    ],
+    "options": [
+      { "text": "6 and 15" },
+      { "text": "8 and 21" },
+      { "text": "9 and 12" },
+      { "text": "10 and 20" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Choose the pair that is not coprime."
+    ],
+    "options": [
+      { "text": "9 and 10" },
+      { "text": "11 and 12" },
+      { "text": "6 and 9" },
+      { "text": "7 and 20" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Which of the following are twin primes?"
+    ],
+    "options": [
+      { "text": "17 and 19" },
+      { "text": "11 and 17" },
+      { "text": "13 and 19" },
+      { "text": "7 and 11" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which pair is NOT a twin prime?"
+    ],
+    "options": [
+      { "text": "11 and 13" },
+      { "text": "29 and 31" },
+      { "text": "5 and 7" },
+      { "text": "19 and 23" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Which pair of numbers is NOT coprime?"
+    ],
+    "options": [
+      { "text": "8 and 15" },
+      { "text": "7 and 10" },
+      { "text": "9 and 16" },
+      { "text": "6 and 27" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Which of the following pairs are twin primes?"
+    ],
+    "options": [
+      { "text": "19 and 23" },
+      { "text": "17 and 19" },
+      { "text": "3 and 9" },
+      { "text": "13 and 17" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Which of the following is a common factor of both 36 and 60?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "5" },
+      { "text": "7" },
+      { "text": "9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Give the prime factorisation of 32."
+    ],
+    "options": [
+      { "text": "2 × 2" },
+      { "text": "2 × 2 × 2" },
+      { "text": "2 × 2 × 2 × 2" },
+      { "text": "2 × 2 × 2 × 2 × 2" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Find the values of a and b."
+    ],
+    "options": [
+      { "text": "a = 4, b = 4" },
+      { "text": "a = 3, b = 3" },
+      { "text": "a = 2, b = 2" },
+      { "text": "a = 3, b = 2" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  }
+]
+
+
+
+    }
+  ]
+}
